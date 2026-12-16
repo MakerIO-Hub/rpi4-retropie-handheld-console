@@ -29,8 +29,8 @@ This document provides a step-by-step guide to building a stable, full-screen, v
 
 ## YOUTUBE Video 
 
-Watch the full video:
-[YouTube Video – ESP32-S3 vs. Raspberry Pi Zero W](https://youtu.be/Y1UqzVt5Uwc)
+Watch the full video: [I Built a Hybrid Raspberry Pi 4 Retro Gaming Console! (Handheld + TV!)
+](https://youtu.be/Y1UqzVt5Uwc)
 
 
 ---
