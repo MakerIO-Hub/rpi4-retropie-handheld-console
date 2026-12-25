@@ -27,11 +27,24 @@ This document provides a step-by-step guide to building a stable, full-screen, v
 
 ---
 
-## YOUTUBE Video 
+## Follow the complete Raspberry Pi 4 Retro Game Console project:
 
-Watch the full video: [I Built a Hybrid Raspberry Pi 4 Retro Gaming Console! (Handheld + TV!)
+
+- 📺 **Part 1 – Watch the full video: [I Built a Hybrid Raspberry Pi 4 Retro Gaming Console! (Handheld + TV!)
 ](https://youtu.be/Y1UqzVt5Uwc)
+- 📺 **Part 2 – Watch the full video: [ Gaming Launcher for Raspberry Pi 4 Gaming Console!](XXXXXXXXXX)
+  
+---
 
+### **PCB Design & Manufacturing**
+
+If you have a schematic but want to speed up the process of generating PCB files, you can try [JLCPCB Layout Service](https://jlcpcb.com/?from=MakerIO).
+
+Their professional engineers can turn your schematic into manufacturing-ready PCB files in as little as 3 working days. You can then use the completed PCB files to directly place an order for PCB fabrication or PCBA on JLCPCB.
+
+If you'd like to give this service a try, why not claim a \$90 Layout Service coupon first: [Claim your \$90 Coupon Center](https://jlcpcb.com/coupon-center?from=MakerIO_couponcenter)
+
+---
 
 ---
 
